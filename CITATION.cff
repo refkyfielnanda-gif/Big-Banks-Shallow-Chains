@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "Big Banks, Shallow Chains? Replication Package"
+message: "If you use this dataset or code, please cite the paper."
+type: dataset
+authors:
+  - family-names: Fielnanda
+    given-names: Refky
+    affiliation: "UIN Sulthan Thaha Saifuddin Jambi"
+  - family-names: Rafidah
+    affiliation: "UIN Sulthan Thaha Saifuddin Jambi"
+  - family-names: Ismail
+    given-names: Shafinar
+    affiliation: "Universiti Teknologi MARA"
+year: 2026
+license: MIT
