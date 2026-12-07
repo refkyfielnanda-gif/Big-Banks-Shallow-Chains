@@ -80,3 +80,12 @@ Missing values that reduce individual specifications:
 ## 5. Accessed
 
 All series were retrieved in August 2026. World Bank data are revised periodically, so values downloaded later may differ slightly from those recorded here; `panel.csv` is the frozen version on which the published results rest.
+
+## 6. Halal-relevant outcome: UN Comtrade meat exports (added in v1.1.0)
+
+`comtrade_meat_oic.csv` holds, for each reporter and year 2019–2024, exports of meat (HS chapter 02) and meat preparations (HS chapter 16) to all partners (`world_0216`, `world_02`) and to the 57 OIC member states excluding the reporter itself (`oic_0216`, `oic_02`), in current US$.
+
+- Source: UN Comtrade (https://comtradeplus.un.org), reporter-recorded exports, HS as reported, annual frequency, partner = all, partner 2 = World, mode of transport = all, customs procedure = all. Value field: `primaryValue`.
+- Downloaded 7 December 2026 as two files (2019–2021 and 2022–2024). The raw files are not redistributed; with the same query, `code/06_halal_outcome.py` rebuilds the aggregate if the raw CSVs are placed in `data/comtrade_raw/`.
+- OIC membership is coded by M49 partner codes listed in `code/06_halal_outcome.py`.
+- Coverage: Nigeria did not report for 2022–2024, so the meat-export regressions use 76 of the 79 estimation observations.
